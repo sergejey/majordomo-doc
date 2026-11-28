@@ -24,3 +24,19 @@ curl -s https://raw.githubusercontent.com/sergejey/majordomo-rpi-install/main/in
 операционной системы, платформа MajorDoMo будет готова к использованию.
 
 Ссылка для скачивания готового образа и детали установки доступны на [странице проекта](https://connect.smartliving.ru/tasks/20.html).
+
+### Первый запуск
+
+После установки откройте `http://<адрес-сервера>/`. Код принудительно показывает мастер первого запуска: в базе ещё нет настроек `SITE_LANGUAGE`, `SITE_TIMEZONE` и `HOOK_BEFORE_SAY`. Заполните язык, часовой пояс и тему — мастер создаст записи и перенаправит на главную страницу. Только после этого открывайте панель управления `http://<адрес-сервера>/admin.php`.
+
+### Запуск фоновых циклов
+
+Для работы сценариев, истории свойств, опросов и планировщика должен быть запущен `cycle.php`. Готовый юнит поставляется в файле `majordomo.service.sample`:
+
+```bash
+sudo cp majordomo.service.sample /etc/systemd/system/majordomo.service
+sudo systemctl daemon-reload
+sudo systemctl enable --now majordomo
+```
+
+Если MajorDoMo установлен не в `/var/www/html`, поправьте `WorkingDirectory` и `ExecStart`. Важные параметры юнита: запуск после базы данных и MQTT-брокера (`After=`/`Wants=`), `KillMode=control-group`, `TimeoutStopSec=30` и `Restart=always`. Без них циклы могут падать при загрузке системы, а остановка из панели оставляет фоновые процессы выключенными.
