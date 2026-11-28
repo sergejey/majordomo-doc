@@ -23,7 +23,7 @@ of technical automation as useful and exciting hobby :)
 
 {{% blocks/section color="dark" type="row" %}}
 
-{{% blocks/feature icon="fa-lightbulb" title="CONNECT" url="https://connect.smartliving.ru/" %}}
+{{% blocks/feature icon="fa-lightbulb" title="CONNECT" url="https://connect.majordomohome.com/" %}}
 CONNECT &mdash; MajorDoMo community portal.
 {{% /blocks/feature %}}
 

@@ -18,7 +18,7 @@ weight: 60
 **источником поддержки** авторов, работающих над платформой.
 {{% /alert %}}
 
-[**Подключить сервис**](https://connect.smartliving.ru/services/s2.html)
+[**Подключить сервис**](https://connect.majordomohome.com/services/s2.html)
 
 После создания аккаунта в сервисе CONNECT, необходимо прописать его в систему MajorDoMo через раздел
 **Cистема / CONNECT**.
