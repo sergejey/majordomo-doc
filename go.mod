@@ -1,4 +1,4 @@
-module github.com/google/docsy-example
+module github.com/sergejey/majordomo-doc
 
 go 1.12
 
