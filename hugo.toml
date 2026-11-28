@@ -76,6 +76,14 @@ weight = 1
 title = "MajorDoMo"
 description = "Открытая платформа домашней автоматики"
 
+[languages.uk]
+contentDir = "content/uk"
+languageName = "Українська"
+weight = 2
+[languages.uk.params]
+title = "MajorDoMo"
+description = "Відкрита платформа домашньої автоматизації"
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.parser.attribute]
