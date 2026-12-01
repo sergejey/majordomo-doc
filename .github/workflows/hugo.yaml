@@ -101,8 +101,8 @@ jobs:
         run: |
           if [[ -f package-lock.json ]]; then
             echo "Installing Node.js dependencies..."
+            npm ci            
           fi
-          npm ci
 
       - name: Cache restore
         id: cache-restore
